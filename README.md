@@ -1,4 +1,5 @@
 📊 Sales Data Visualization Project
+
 📌 Project Overview
 
 This project focuses on visualizing sales data to transform raw transactional data into meaningful visual insights.
@@ -59,5 +60,6 @@ Line Chart – Sales evolution over time.
 Pie Chart – Sales distribution by product line.
 
 Histogram – Distribution of sales values.
+
 
 Each visualization includes a brief interpretation to highlight key observations.
